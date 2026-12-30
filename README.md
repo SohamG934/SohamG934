@@ -72,8 +72,8 @@
 
 ## 🔄 Recent Commits & Contributions
 <!-- COMMITS:START -->
+- [Update README](https://github.com/SohamG934/SohamG934/commit/fa6154d930e9479c71698ae8ac1367aa112e70a9) — _SohamG934/SohamG934_
 - [Update README](https://github.com/SohamG934/SohamG934/commit/605e6f1c28bc7d6804c00333d5a45635fdb251ab) — _SohamG934/SohamG934_
-- [Update README](https://github.com/SohamG934/SohamG934/commit/1961fff97fbd015dc892fd2ac9454d95f3f3f5b7) — _SohamG934/SohamG934_
 - [changed readme](https://github.com/SohamG934/agentic-retrieval/commit/bd23ae99418e726a63832d97579251221065b6dc) — _SohamG934/agentic-retrieval_
 - [initial commit](https://github.com/SohamG934/agentic-retrieval/commit/903a8c650e4129e2e2c15c7be65cb67ab0be7872) — _SohamG934/agentic-retrieval_
 <!-- COMMITS:END -->
